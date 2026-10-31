@@ -20,7 +20,7 @@ The Lean 4 kernel extending the SIDE framework to cosmological scale. 0 sorry, 0
 
 3. **Formation-Fano bridge** (`FanoFormation.lean`) — `xi_total_eq_fano`, `coupled_symm` (coupling is symmetric), `coupling_count` (each mechanism class couples to exactly 6 others via shared Fano lines), `block_length`, `visible_dim`, `dark_dim`, `formation_rate` (2² = visible_slots), and `block_match_steane`.
 
-Cosmology meets arithmetic at the Fano plane. The (ℤ/2)³ generators {−1, 2, 3} that produce the seven mechanism classes (SIDE-trivium) are the same generators that organize cosmological matter content into the visible-dark partition with the Class A prediction Ω_b = 4/81. Class A predicts 0.04938; Planck 2018 measures 0.04930 ± 0.00059; deviation 0.13σ. Classes B (Gravitational), C (Gauge), D (Information) excluded by 18.6σ to 351σ.
+Cosmology meets arithmetic at the Fano plane. The (ℤ/2)³ generators {−1, 2, 3} that produce the seven mechanism classes (SIDE-trivium) are the same generators that organize cosmological matter content into the visible-dark partition with the Class A prediction Ω_b = 4/81. Class A predicts 0.04938; Planck 2018 measures 0.04930 ± 0.00059; deviation 0.14σ. Classes B (Gravitational), C (Gauge), D (Information) excluded by 18.6σ to 351σ.
 
 Member of the **PLACE TO STAND federation of kernels**. Independent: own toolchain pin, own Zenodo deposit, own version history. Cross-kernel content travels by vendoring-with-attribution, not via Lake dependencies.
 

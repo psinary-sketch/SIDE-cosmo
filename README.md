@@ -35,7 +35,7 @@ with the dark sector theorem and the prediction Ω_b = 4/81.
 
 | Quantity | Predicted | Measured | Status |
 |:---------|:----------|:---------|:-------|
-| Ω_b (baryon density) | 0.04938 | 0.04930 ± 0.00059 (Planck 2018) | 0.13σ ✓ |
+| Ω_b (baryon density) | 0.04938 | 0.04930 ± 0.00059 (Planck 2018) | 0.14σ ✓ |
 | ΔH₀ (Hubble tension) | 6.65 km/s/Mpc | 6.14 ± 0.97 (H0DN) | 0.53σ ✓ |
 | w (dark energy EoS) | -1 | -0.996 ± 0.046 (DESI DR2) | 0.07σ ✓ |
 | Dark matter direct | null | null (LZ, XENON, PandaX) | ✓ |

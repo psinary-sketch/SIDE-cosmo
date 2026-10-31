@@ -155,7 +155,7 @@ The cosmological cluster is the first batch-wave anticipated for Phase 2 publica
 
 7. **Counts are theorem-status.** Load-bearing: formation tuple (2, 3, 2, 0); formation total = 7; visible = 4; dark = 77; Fano points = 7; |GL(3, 𝔽₂)| = 168 = 24 × 7; each class couples to exactly 6 others; Ω_b = 4/81. Other counts ("three modules") are descriptive.
 
-8. **Planck reference value reconciliation pending.** The README quotes Ω_b = 0.04930 ± 0.00059 (Planck 2018, derived precision). Some downstream artifacts use 0.04897 ± 0.0031 (older Planck reference). These should be reconciled to a single canonical Planck citation across deposit, README, and Phase 2 papers.
+8. **Planck reference reconciled.** One citation stands across deposit, README and Phase 2 papers: Planck 2018 (arXiv 1807.06209), Ω_b h² = 0.02237 ± 0.00015, H₀ = 67.36, so Ω_b = 0.04930 ± 0.00059. The older 0.04897 ± 0.0031 is superseded.
 
 ---
 

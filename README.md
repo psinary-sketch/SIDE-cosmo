@@ -1,5 +1,22 @@
 # SIDE-cosmo
 
+**The seven columns.** The check matrix of the Hamming code of length 7 has as its columns the seven nonzero triples of bits, which are the seven quadratic fields written by their exponents of −1, 2 and 3. This kernel compiles the property of those columns that the papers use.
+
+## What this kernel proves, and how to check it
+
+Each statement is a theorem at tag `v0.3.1`. Build at the tag, open the file at the line, and run `#print axioms` on the name.
+
+| Statement | Declaration | File and line | Standing |
+|---|---|---|---|
+| The seven columns of the Hamming parity-check matrix are distinct and nonzero. | `knill_laflamme_t1` | `SIDECosmo/SteaneExemplar.lean` :69 | derived |
+
+**The paper.** *The Third Identity Element of Arithmetic* cites it (row I10). Deposited at Zenodo; the monograph's record for all versions is 10.5281/zenodo.19675355.
+
+**The kernel's other files** belong to the programme's work on formation counts beyond number theory, whose papers are in preparation.
+
+## Build and history
+
+
 SIDE-cosmo compiles natural-number arithmetic on a four-component tuple: slot counts for the tuple xi, a wall-squared identity, a strict inequality between visible and total slots, and Fano-incidence arithmetic. Statements at 95d2540:
 
     theorem xi_total : total_slots xi = 81 (SIDECosmo/FormationPhaseSpace.lean :59)
